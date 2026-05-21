@@ -55,7 +55,7 @@
 - 📧 Email: mostarifakhatun9080@gmail.com
 - 🌍 Portfolio: your-portfolio-link
 - 💼 LinkedIn: your-linkedin-link
-- 🐱 GitHub:  
+- 🐱 GitHub:arifa-codes/arifa-codes  
 
 ## ✨ Quote
 
